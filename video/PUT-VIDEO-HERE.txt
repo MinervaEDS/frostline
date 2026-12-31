@@ -1,0 +1,2 @@
+Export the FrostLine Pitch Teaser as an MP4, name it frostline.mp4 and put it in this folder.
+Until it is here, the site hides its video section.
